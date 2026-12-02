@@ -1,2 +1,1 @@
-# jupyter-exploration
-This is my first repo for ITAI 1378.
+#Applied AI Portfolio - Houston Community College
