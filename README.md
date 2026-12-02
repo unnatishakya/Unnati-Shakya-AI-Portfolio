@@ -1,6 +1,6 @@
 # Unnati Shakya - Applied AI Portfolio
 
-Labs and assignments from ITAI 1378 (Computer Vision) at Houston Community College, organized by topic. Each lab folder has a README covering the problem statement, approach, results, key findings, technologies used, and how to run it, plus the notebook, requirements, and a results folder.
+Labs and assignments from ITAI 1378 (Computer Vision) at Houston Community College. Each lab folder has a README covering the problem statement, approach, results, key findings, technologies used, and how to run it, plus the notebook, requirements, and a results folder.
 
 | Topic | Lab | Description |
 |---|---|---|
