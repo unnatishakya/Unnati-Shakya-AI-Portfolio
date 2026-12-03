@@ -1,5 +1,7 @@
-L10: Video Analysis and Object Tracking
-Course: ITAI 1378 - Computer Vision, Houston Community College Lab template: Patricia McManus (HCC); completed by Unnati Shakya
+#L10: Video Analysis and Object Tracking
+
+**Course:** ITAI 1378 - Computer Vision, Houston Community College
+**Lab template:** Patricia McManus (HCC); completed by Unnati Shakya
 
 ## Problem Statement
 How do you track objects across video frames over time to measure real-world events like zone dwell time—and how do tracker parameters affect track continuity and processing speed? This lab compares detection alone against tracking-by-detection (ByteTrack) and runs a controlled single-variable experiment on a 30-second video clip.
