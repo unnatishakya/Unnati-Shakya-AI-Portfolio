@@ -1,4 +1,4 @@
-#L10: Video Analysis and Object Tracking
+# L10: Video Analysis and Object Tracking
 
 **Course:** ITAI 1378 - Computer Vision, Houston Community College
 **Lab template:** Patricia McManus (HCC); completed by Unnati Shakya
