@@ -10,6 +10,7 @@ Labs and assignments from ITAI 1378 (Computer Vision) at Houston Community Colle
 | DeepLearning | [L04](DeepLearning/L04) | Chihuahua or Muffin (fully connected network) |
 | DeepLearning | [L05](DeepLearning/L05) | Chihuahua or Muffin with a CNN |
 | ComputerVision | [L06](ComputerVision/L06) | Object detection and segmentation with YOLO11 and SAM 2 |
+| ComputerVision | [L10](ComputerVision/L06) | Video Analysis and Object Tracking |
 | NLP | [L08](NLP/L08) | Vision Transformers and visual language models (VLMs) |
 
 LinkedIn: https://www.linkedin.com/in/unnatishakya/ 
